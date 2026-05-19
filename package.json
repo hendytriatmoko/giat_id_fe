@@ -1,0 +1,50 @@
+{
+  "name": "giatid",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.13.6",
+    "@panoptic-it-solutions/unifi-api-client": "^1.0.15",
+    "@slosarek/docxtemplater-image-module-free": "^1.2.0",
+    "cookie-universal-nuxt": "^2.2.1",
+    "core-js": "^3.19.3",
+    "docx-templates": "^4.15.0",
+    "docxtemplater": "^3.67.6",
+    "docxtemplater-image-module-free": "^1.1.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "file-saver": "^2.0.5",
+    "image-size": "^0.9.7",
+    "jspdf": "^2.5.1",
+    "leaflet": "^1.9.4",
+    "mammoth": "^1.5.1",
+    "mapbox-gl": "^3.15.0",
+    "moment": "^2.29.4",
+    "multer": "^2.0.2",
+    "nuxt": "^2.15.8",
+    "pdf-parse": "^1.1.1",
+    "pizzip": "^3.2.0",
+    "unifi-client": "^0.11.1",
+    "v-viewer": "^1.5.1",
+    "viewerjs": "^1.11.7",
+    "vue": "^2.6.14",
+    "vue-image-upload-resize": "^2.3.0",
+    "vue-round-slider": "^1.0.1",
+    "vue-server-renderer": "^2.6.14",
+    "vue-template-compiler": "^2.6.14",
+    "vue2-leaflet": "^2.7.1",
+    "vuetify": "^2.6.1",
+    "webpack": "^4.46.0",
+    "word-extractor": "^1.0.4"
+  },
+  "devDependencies": {
+    "@nuxtjs/pwa": "^3.3.5",
+    "@nuxtjs/vuetify": "^1.12.3"
+  }
+}
